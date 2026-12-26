@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena Counterfactual — every lost order shows the winning bid</title>
+<meta name="description" content="Replayable sealed-bid bot duels: counterfactual winning-bid panel, 12-seed league, what-if version compare, hash-verified log import.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <div class="brand">BOTARENA <span>COUNTERFACTUAL</span></div>
+  <nav id="tabs">
+    <button data-screen="arena" class="on">1 Arena</button>
+    <button data-screen="replay">2 Replay</button>
+    <button data-screen="league">3 League</button>
+    <button data-screen="compare">4 Version compare</button>
+    <button data-screen="developer">5 Developer</button>
+  </nav>
+</header>
+<div class="rules">30 orders × 2 legs, seats swap · cost <b>3 / unit</b> · <b>24 capacity</b> per leg · lowest <b>valid</b> bid wins (cost &lt; bid ≤ ceiling) · <b>seat A wins ties</b> · winner earns bid − cost</div>
+<main id="screen"></main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
