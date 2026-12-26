@@ -45,7 +45,7 @@ function duelView(record, { replay = false } = {}) {
   const winnerName = record.winnerSeat ? botById((record.winnerSeat === 'A' ? record.a : record.b).botId).name : null;
   return `<div class="duel">${botCard(record, 'A')}
     <div class="order"><div class="sub">LEG ${record.leg} · ORDER ${record.n} / 30</div>
-      <div class="big">${record.order.size} units</div>
+      <div class="big">${record.order.size} unit${record.order.size === 1 ? '' : 's'}</div>
       <div class="sub">ceiling ${record.order.ceiling} · cost ${record.cost}</div>
       <div class="sub">valid: ${record.cost + 1}–${record.order.ceiling}</div></div>
     ${botCard(record, 'B')}</div>
